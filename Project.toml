@@ -8,6 +8,7 @@ HalfIntegers = "f0d1745a-41c9-11e9-1dd9-e5d34d218721"
 IsotopeTable = "301f09c9-9f3f-4b04-816f-ee47ab44b8cb"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 NaturallyUnitful = "872cf16e-200e-11e9-2cdf-8bb39cfbec41"
+RationalRoots = "308eb6b3-cc68-5ff3-9e97-c3c4da4fa681"
 SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 WignerSymbols = "9f57e263-0b3d-5e2e-b1be-24f2bb48858b"
@@ -17,6 +18,7 @@ HalfIntegers = "1.6.0"
 IsotopeTable = "0.2.0"
 LinearAlgebra = "1.12.0"
 NaturallyUnitful = "1.0.0"
+RationalRoots = "0.2.1"
 SpecialFunctions = "2.8.0"
 StaticArrays = "1.9.18"
 WignerSymbols = "2.1.0"
@@ -24,6 +26,9 @@ julia = "1.11"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[workspace]
+projects = ["docs"]
 
 [targets]
 test = ["Test"]
