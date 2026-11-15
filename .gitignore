@@ -1,1 +1,10 @@
-/Manifest*.toml
+Manifest.toml
+
+docs/build/*
+docs/pdf/*
+docs/html/*
+
+# Nix / direnv
+result
+result-*
+.direnv/

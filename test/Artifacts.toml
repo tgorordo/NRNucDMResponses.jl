@@ -1,0 +1,17 @@
+[bigstick]
+git-tree-sha1 = "070461437c516da995258688a5281bc8402e7e3b"
+lazy = true
+
+    [[bigstick.download]]
+    sha256 = "79b041fdce23bb2d13f7fbe45d78421153070e234110bfe61c198f8036ed2bd6"
+    size = 2297284
+    url = "https://github.com/cwjsdsu/BigstickPublick/archive/63e16b5472f22dd6135ebe2bae7dae79cd50e849.tar.gz"
+
+[dmformfactor]
+git-tree-sha1 = "76521eaf8a1177d6d1584fadb3faf8a741a2a4f1"
+lazy = true
+
+    [[dmformfactor.download]]
+    sha256 = "4e0f70e6e780f3f4a40faa14792cae239d1989cf15d1e211b4fd7389b0460727"
+    size = 745407
+    url = "https://www.ocf.berkeley.edu/~nanand/software/dmformfactor/v6.zip"
