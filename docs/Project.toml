@@ -1,0 +1,10 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+DocumenterCitations = "daee34ce-89f3-4625-b898-19384cb65244"
+DocumenterInterLinks = "d12716ef-a0f6-4df4-a9f1-a5a34e75c656"
+HalfIntegers = "f0d1745a-41c9-11e9-1dd9-e5d34d218721"
+IsotopeTable = "301f09c9-9f3f-4b04-816f-ee47ab44b8cb"
+LiveServer = "16fef848-5104-11e9-1b77-fb7a48bbb589"
+NRNucDMResponses = "12ca0a37-5c5b-4157-8b90-0970baaddcf5"
+NaturallyUnitful = "872cf16e-200e-11e9-2cdf-8bb39cfbec41"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"

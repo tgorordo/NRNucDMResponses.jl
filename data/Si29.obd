@@ -1,0 +1,28 @@
+! one-body densities of the dmformfactor (v6) default library, Z = 14, A = 29, J = 1/2
+ ONE-BODY DENSITY MATRIX FOR 2JF = 1 2TF = 1 2JI = 1 2TI = 1 2JO = 0 2TO = 0
+    0   1    0   1   4.
+    1   1    1   1   4.
+    1   3    1   3   5.65685
+    2   1    2   1   1.6791266
+    2   3    2   3   0.8589358
+    2   5    2   5   5.8344745
+ ONE-BODY DENSITY MATRIX FOR 2JF = 1 2TF = 1 2JI = 1 2TI = 1 2JO = 0 2TO = 2
+    2   1    2   1   0.5065078
+    2   3    2   3   0.1242974
+    2   5    2   5   0.1833635
+ ONE-BODY DENSITY MATRIX FOR 2JF = 1 2TF = 1 2JI = 1 2TI = 1 2JO = 2 2TO = 0
+    2   1    2   1   0.5720814
+    2   3    2   1   0.0249074
+    2   1    2   3   -0.0249074
+    2   3    2   3   -0.0803281
+    2   5    2   3   0.1966218
+    2   3    2   5   -0.1966218
+    2   5    2   5   0.1152554
+ ONE-BODY DENSITY MATRIX FOR 2JF = 1 2TF = 1 2JI = 1 2TI = 1 2JO = 2 2TO = 2
+    2   1    2   1   0.5528034
+    2   3    2   1   0.0142132
+    2   1    2   3   -0.0142132
+    2   3    2   3   -0.087539
+    2   5    2   3   0.1856207
+    2   3    2   5   -0.1856207
+    2   5    2   5   0.1110496
