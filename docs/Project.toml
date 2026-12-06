@@ -8,3 +8,6 @@ LiveServer = "16fef848-5104-11e9-1b77-fb7a48bbb589"
 NRNucDMResponses = "12ca0a37-5c5b-4157-8b90-0970baaddcf5"
 NaturallyUnitful = "872cf16e-200e-11e9-2cdf-8bb39cfbec41"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+
+[compat]
+StaticArrays = "1.9.26"
