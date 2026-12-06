@@ -18,3 +18,6 @@ StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 SymbolicsMathLink = "7963cd39-1b62-4514-9cf0-788fb5452611"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 p7zip_jll = "3f19e933-33d8-53b3-aaab-bd5110c3b7a0"
+
+[compat]
+Printf = "1.11"
